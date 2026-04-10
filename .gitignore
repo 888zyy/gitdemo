@@ -1,0 +1,29 @@
+# 核心：屏蔽整个node_modules文件夹（多余的JS文件全在这）
+node_modules/
+
+# 屏蔽Git全局配置、本地配置
+.gitconfig
+.gitignore.local
+
+# 屏蔽IDE/编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 屏蔽系统自动生成的文件
+.DS_Store
+Thumbs.db
+
+# 屏蔽日志、缓存、临时文件
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+*.tmp
+
+# 屏蔽环境变量、本地配置
+.env
+.env.local
